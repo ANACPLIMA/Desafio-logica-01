@@ -3,11 +3,7 @@ function calcularValorDeCompra( valor,desconto ){
     return resultado; 
 }
 
-function calcularDesconto ( valor,desconto) {
-    const resultadoDoDesconto = calcularValorDeCompra(100,10)
-    const calcularDesconto = resultadoDoDesconto = 10;
-    return resultadoDoDesconto;
-}
+
 module.exports = {
     calcularValorDeCompra
 }
